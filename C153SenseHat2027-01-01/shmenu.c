@@ -213,7 +213,9 @@ void lps25h(void){
 void lsm9ds1(void)
 {
     //TODO
-    printf("magnetometer = %.2f\n", ShGetMG()); 
+    printf("magnetometer x = %.2f\n", ShGetMagX()); 
+    printf("magnetometer y = %.2f\n", ShGetMagY()); 
+    printf("magnetometer z = %.2f\n", ShGetMagZ()); 
     printf("accelerometer x = %.2f \n", ShGetAccelX());
     printf("accelerometer y = %.2f \n", ShGetAccelY());
     printf("accelerometer z = %.2f \n", ShGetAccelZ());
