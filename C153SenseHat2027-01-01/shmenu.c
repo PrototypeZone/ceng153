@@ -1,6 +1,6 @@
 /** @brief Examples of sense-hat usage
  *  @file shmenu.c
- *  @since 2025-08-25
+ *  @since 2026-12-16
  *
  *  compile by typing gcc shmenu.c hts221.c lps25h.c led2472g.c lsm9ds1.c tcs3400.c -li2c
  *               or just 'make'
@@ -14,7 +14,7 @@
  * @version CENG153, serial: 1a2b3c4d
  * @author Kris Medri
  * @author Modifier's Name
- * @since 2024-03-15
+ * @since 2026-12-16
  * @param void
  * @return void
  */
@@ -206,7 +206,7 @@ void lps25h(void){
  * @version CENG153, serial: 1a2b3c4d
  * @author Kris Medri
  * @author Modifier's Name
- * @since 2025-08-25
+ * @since 2026-12-16
  * @param void
  * @return void
  */
