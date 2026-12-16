@@ -28,7 +28,7 @@ int main(void)
     do{
         printf("\nExamples of sense-hat usage\n");
         printf("Commands: 0=serial, 1=led2472g, ");
-        printf("3=hts221, 4=lps25h, 7=shtest, q=quit\n\n");
+        printf("3=hts221, 4=lps25h, 5=lsm9ds1, 7=shtest, q=quit\n\n");
         printf("Enter command: ");
         scanf("%c", &cmd);
         scanf("%c", &enterkey);
